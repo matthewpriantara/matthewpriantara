@@ -29,38 +29,6 @@ I'm Matthew. I study Software Engineering Technology at Universitas Gadjah Mada 
 </picture>
 </a></td>
   </tr>
-  <tr>
-    <td width="50%"><a href="https://hematify-website.vercel.app">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/cards/hematai-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/cards/hematai-light.svg">
-  <img alt="HematAI: Snap a receipt or a transfer screenshot and vision AI turns it into a validated transaction in under five seconds." src="assets/cards/hematai-dark.svg" width="100%">
-</picture>
-</a></td>
-    <td width="50%"><a href="https://kumpul-fe.vercel.app/">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/cards/kumpul-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/cards/kumpul-light.svg">
-  <img alt="KUMPUL: SMEs pool orders to reach supplier minimums, and sell leftover materials to waste banks." src="assets/cards/kumpul-dark.svg" width="100%">
-</picture>
-</a></td>
-  </tr>
-  <tr>
-    <td width="50%"><a href="https://donggala-hub.vercel.app">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/cards/donggala-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/cards/donggala-light.svg">
-  <img alt="Donggala Hub: Stories, weaving motifs, tour booking and a craft shop for Towale and Limboro in Central Sulawesi." src="assets/cards/donggala-dark.svg" width="100%">
-</picture>
-</a></td>
-    <td width="50%"><a href="https://silab-tedi.vercel.app">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/cards/silab-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/cards/silab-light.svg">
-  <img alt="SILAB: Room reservations, equipment borrowing and inventory for the department's laboratories." src="assets/cards/silab-dark.svg" width="100%">
-</picture>
-</a></td>
-  </tr>
 </table>
 
 <sub>More on <a href="https://matthewpriantara.web.id">matthewpriantara.web.id</a>, including the designs I made in Figma.</sub>

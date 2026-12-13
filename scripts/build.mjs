@@ -82,6 +82,41 @@ function chapter(t, n, label, title, note) {
   return svg(t, W, H, body, { fonts: ["geist-900", "geistmono-400", "caveat-600"], bg: false, title: `${title}${note ? `: ${note}` : ""}` })
 }
 
+// ---------------------------------------------------------------- MacBook mockup
+// A 16:10 screenshot set exactly inside the display, so the screen has no gaps and the
+// whole laptop, base included, fits the preview area.
+function macbook(screen, w, h) {
+  const sh = 168, sw = sh * 1.6, bez = 6, top = 7
+  const lw = sw + bez * 2, lh = sh + bez + top
+  const x0 = (w - lw) / 2, y0 = 14
+  const by = y0 + lh, bw = lw * 1.13, bx = (w - bw) / 2, bh = 8
+  const pill = (x, y, rot, label, bg, fg, dot) => {
+    const pw = measure(label, "geistmono-600", 8.5, 1.2) + 24
+    return `<g transform="rotate(${rot} ${x + pw / 2} ${y + 9})"><rect x="${x}" y="${y}" width="${pw}" height="18" rx="9" fill="${bg}" stroke="${fg}" stroke-opacity="0.25"/><circle cx="${x + 9}" cy="${y + 9}" r="2.6" fill="${dot}"/><text x="${x + 15}" y="${y + 12.2}" font-family='${FAMILY.mono}' font-weight="600" font-size="8.5" letter-spacing="1.2" fill="${fg}">${label}</text></g>`
+  }
+  return `
+  <defs>
+    <radialGradient id="g1" cx="0.15" cy="0.1" r="0.7"><stop offset="0" stop-color="#e3eedf"/><stop offset="1" stop-color="#e3eedf" stop-opacity="0"/></radialGradient>
+    <radialGradient id="g2" cx="0.85" cy="0.95" r="0.6"><stop offset="0" stop-color="#f6dcd4"/><stop offset="1" stop-color="#f6dcd4" stop-opacity="0"/></radialGradient>
+    <linearGradient id="base" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e4e4e8"/><stop offset="0.55" stop-color="#c9c9cf"/><stop offset="1" stop-color="#9c9ca3"/></linearGradient>
+    <filter id="blur" x="-20%" y="-200%" width="140%" height="500%"><feGaussianBlur stdDeviation="5"/></filter>
+    <clipPath id="scr"><rect x="${x0 + bez}" y="${y0 + top}" width="${sw}" height="${sh}" rx="1.5"/></clipPath>
+  </defs>
+  <rect width="${w}" height="${h}" fill="#f5f1ea"/>
+  <rect width="${w}" height="${h}" fill="url(#g1)"/><rect width="${w}" height="${h}" fill="url(#g2)"/>
+  <ellipse cx="${w / 2}" cy="${by + bh + 3}" rx="${bw / 2 - 6}" ry="5" fill="#3a2a26" opacity="0.28" filter="url(#blur)"/>
+  <rect x="${x0}" y="${y0}" width="${lw}" height="${lh + 2}" rx="9" fill="#1b1b1d"/>
+  <rect x="${x0 + 0.6}" y="${y0 + 0.6}" width="${lw - 1.2}" height="${lh + 0.8}" rx="8.5" fill="none" stroke="#4a4a4f" stroke-width="0.8"/>
+  <circle cx="${w / 2}" cy="${y0 + top / 2}" r="1.1" fill="#3c3c40"/>
+  <image href="${screen}" x="${x0 + bez}" y="${y0 + top}" width="${sw}" height="${sh}" preserveAspectRatio="xMidYMid slice" clip-path="url(#scr)"/>
+  <path d="M${bx} ${by} H${bx + bw} V${by + bh - 3} Q${bx + bw} ${by + bh} ${bx + bw - 10} ${by + bh} H${bx + 10} Q${bx} ${by + bh} ${bx} ${by + bh - 3} Z" fill="url(#base)"/>
+  <rect x="${bx}" y="${by}" width="${bw}" height="1.2" fill="#f4f4f6"/>
+  <path d="M${w / 2 - 26} ${by} H${w / 2 + 26} V${by + 2} Q${w / 2 + 26} ${by + 3.4} ${w / 2 + 23} ${by + 3.4} H${w / 2 - 23} Q${w / 2 - 26} ${by + 3.4} ${w / 2 - 26} ${by + 2} Z" fill="#a4a4ab"/>
+  ${pill(16, 52, -6, "AMAN", "#e8f2ea", "#2f6f45", "#3f9a5e")}
+  ${pill(10, 150, 4, "WASPADA", "#f8eed6", "#7d5a00", "#c99a1e")}
+  ${pill(w - 86, 98, 5, "BAHAYA", "#fbe4e7", "#9e2f42", "#d2506a")}`
+}
+
 // ---------------------------------------------------------------- project card
 function card(t, p) {
   const CW = 405, IH = 226, pad = 18
@@ -91,11 +126,13 @@ function card(t, p) {
   const ySum = yName + 22
   const yStack = ySum + sum.length * 16 + 10
   const H = yStack + 30
-  const img = dataUri(`assets/img/${p.image}`, "image/jpeg")
+  const preview = p.screen
+    ? macbook(dataUri(`assets/img/${p.screen}`, "image/jpeg"), CW, IH)
+    : `<image href="${dataUri(`assets/img/${p.image}`, "image/jpeg")}" width="${CW}" height="${IH}" preserveAspectRatio="xMidYMid slice"/>`
   const body = `
   <defs><clipPath id="c"><path d="M0 16 Q0 0 16 0 H${CW - 16} Q${CW} 0 ${CW} 16 V${IH} H0Z"/></clipPath></defs>
   <rect width="${CW}" height="${H}" rx="16" fill="${t.card}"/>
-  <image href="${img}" width="${CW}" height="${IH}" preserveAspectRatio="xMidYMid slice" clip-path="url(#c)"/>
+  <g clip-path="url(#c)">${preview}</g>
   <line x1="0" y1="${IH}" x2="${CW}" y2="${IH}" stroke="${t.line}"/>
   <rect x="0.5" y="0.5" width="${CW - 1}" height="${H - 1}" rx="16" fill="none" stroke="${t.line}"/>
   <text x="${pad}" y="${yName}" font-family='${FAMILY.sans}' font-weight="700" font-size="18" fill="${t.fg}">${esc(p.name)}</text>

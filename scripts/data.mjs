@@ -9,34 +9,10 @@ export const projects = [
     url: "apdpdu.web.id", href: "https://apdpdu.web.id", part: "frontend + AI",
   },
   {
-    slug: "verifin", name: "VERIFIN", note: "job-scam auditor", image: "verifin.jpg",
+    slug: "verifin", name: "VERIFIN", note: "job-scam auditor", screen: "verifin-screen.jpg",
     summary: "Reads a job poster with OCR, checks the company's domain, and has an LLM flag the scam signs.",
     stack: ["Next.js", "FastAPI", "PostgreSQL", "Redis", "PaddleOCR"],
     url: "verifin.web.id", href: "https://verifin.web.id",
-  },
-  {
-    slug: "hematai", name: "HematAI", note: "receipt in, ledger out", image: "hematify.jpg",
-    summary: "Snap a receipt or a transfer screenshot and vision AI turns it into a validated transaction in under five seconds.",
-    stack: ["Next.js", "Prisma", "PostgreSQL", "Vercel AI SDK", "Auth.js"],
-    url: "hematify-website.vercel.app", href: "https://hematify-website.vercel.app",
-  },
-  {
-    slug: "kumpul", name: "KUMPUL", note: "won ICOM 2026", image: "kumpul.jpg",
-    summary: "SMEs pool orders to reach supplier minimums, and sell leftover materials to waste banks.",
-    stack: ["Next.js", "Express", "Drizzle", "Supabase", "Gemini"],
-    url: "kumpul-fe.vercel.app", href: "https://kumpul-fe.vercel.app/",
-  },
-  {
-    slug: "donggala", name: "Donggala Hub", note: "two villages", image: "donggala.jpg",
-    summary: "Stories, weaving motifs, tour booking and a craft shop for Towale and Limboro in Central Sulawesi.",
-    stack: ["Next.js", "GSAP", "Lenis", "Leaflet", "Supabase"],
-    url: "donggala-hub.vercel.app", href: "https://donggala-hub.vercel.app",
-  },
-  {
-    slug: "silab", name: "SILAB", note: "campus lab system", image: "silab.jpg",
-    summary: "Room reservations, equipment borrowing and inventory for the department's laboratories.",
-    stack: ["Next.js", "React Hook Form", "Zod", "Express", "Prisma"],
-    url: "silab-tedi.vercel.app", href: "https://silab-tedi.vercel.app", part: "front end",
   },
 ]
 
