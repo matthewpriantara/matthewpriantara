@@ -1,72 +1,130 @@
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
+  <img alt="Matthew Priantara, Software Engineering Technology student at Universitas Gadjah Mada. Currently into full-stack code, UI/UX design and AI products. Open to internships, Yogyakarta." src="assets/hero-dark.svg" width="100%">
+</picture>
 
-  <!-- HEADER TYPING ANIMATION -->
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=E2E8F0&center=true&width=500&lines=Hi,+I'm+Matthew+Priantara;Software+Engineering+%26+Data;UGM+Student" alt="Typing SVG" />
+I'm Matthew. I study Software Engineering Technology at Universitas Gadjah Mada in Yogyakarta and build web products end to end: the interface, the API, the database, and an AI model when it does real work, like reading a job poster with OCR or spotting missing safety gear on CCTV. I started as a UI/UX designer, so I still find out what people need before I write the first component.
 
-  <p>
-    📍 Yogyakarta, Indonesia &nbsp;|&nbsp; 🎓 Universitas Gadjah Mada
-  </p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/ch-projects-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/ch-projects-light.svg">
+  <img alt="Chapter 02, projects: things I've built" src="assets/ch-projects-dark.svg" width="100%">
+</picture>
 
-  <!-- SOCIAL BADGES -->
-  <p>
-    <a href="https://linkedin.com/in/matthewpriantara">
-      <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-    </a>
-    <a href="https://instagram.com/matthewpriantara">
-      <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-    </a>
-    <a href="mailto:matthewhayunajipriantara@mail.ugm.ac.id">
-      <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-    </a>
-    <a href="https://github.com/matthewpriantara">
-      <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-    </a>
-  </p>
+<table>
+  <tr>
+    <td width="50%"><a href="https://apdpdu.web.id">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/cards/pmld-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/cards/pmld-light.svg">
+  <img alt="PMLD: A YOLO11 model I trained spots missing helmets, glasses, gloves and boots on rig CCTV, live in the browser." src="assets/cards/pmld-dark.svg" width="100%">
+</picture>
+</a></td>
+    <td width="50%"><a href="https://verifin.web.id">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/cards/verifin-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/cards/verifin-light.svg">
+  <img alt="VERIFIN: Reads a job poster with OCR, checks the company's domain, and has an LLM flag the scam signs." src="assets/cards/verifin-dark.svg" width="100%">
+</picture>
+</a></td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="https://hematify-website.vercel.app">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/cards/hematai-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/cards/hematai-light.svg">
+  <img alt="HematAI: Snap a receipt or a transfer screenshot and vision AI turns it into a validated transaction in under five seconds." src="assets/cards/hematai-dark.svg" width="100%">
+</picture>
+</a></td>
+    <td width="50%"><a href="https://kumpul-fe.vercel.app/">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/cards/kumpul-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/cards/kumpul-light.svg">
+  <img alt="KUMPUL: SMEs pool orders to reach supplier minimums, and sell leftover materials to waste banks." src="assets/cards/kumpul-dark.svg" width="100%">
+</picture>
+</a></td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="https://donggala-hub.vercel.app">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/cards/donggala-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/cards/donggala-light.svg">
+  <img alt="Donggala Hub: Stories, weaving motifs, tour booking and a craft shop for Towale and Limboro in Central Sulawesi." src="assets/cards/donggala-dark.svg" width="100%">
+</picture>
+</a></td>
+    <td width="50%"><a href="https://silab-tedi.vercel.app">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/cards/silab-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/cards/silab-light.svg">
+  <img alt="SILAB: Room reservations, equipment borrowing and inventory for the department's laboratories." src="assets/cards/silab-dark.svg" width="100%">
+</picture>
+</a></td>
+  </tr>
+</table>
 
-</div>
+<sub>More on <a href="https://matthewpriantara.web.id">matthewpriantara.web.id</a>, including the designs I made in Figma.</sub>
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/ch-stack-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/ch-stack-light.svg">
+  <img alt="Chapter 03, stack: what I build with" src="assets/ch-stack-dark.svg" width="100%">
+</picture>
 
-### About Me
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg">
+  <img alt="Tech stack grouped by layer" src="assets/stack-dark.svg" width="100%">
+</picture>
 
-Software Engineering Student at Universitas Gadjah Mada.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/ch-achievements-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/ch-achievements-light.svg">
+  <img alt="Chapter 04, achievements: wins so far" src="assets/ch-achievements-dark.svg" width="100%">
+</picture>
 
-Passionate about Software Quality Assurance, Data Science, and Fullstack Development.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/awards-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/awards-light.svg">
+  <img alt="1st place, Dynamic Web Programming at Informatics Competition 2026. 1st place, National UI/UX Design Competition at Hology 8.0. Finalist, GEMASTIK XIX 2026 Software Development." src="assets/awards-dark.svg" width="100%">
+</picture>
 
-Building reliable applications with Python, Java, and TypeScript.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/ch-journey-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/ch-journey-light.svg">
+  <img alt="Chapter 05, journey: where I've been" src="assets/ch-journey-dark.svg" width="100%">
+</picture>
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/journey-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/journey-light.svg">
+  <img alt="Roles in organisations and committees from 2024 to 2026" src="assets/journey-dark.svg" width="100%">
+</picture>
 
-### Tech Stack & Tools
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/ch-activity-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/ch-activity-light.svg">
+  <img alt="Chapter 06, activity: on GitHub lately" src="assets/ch-activity-dark.svg" width="100%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/activity-light.svg">
+  <img alt="GitHub contributions, streaks and languages" src="assets/activity-dark.svg" width="100%">
+</picture>
+
+<sub>Drawn every day from my public GitHub data by <a href="scripts/activity.mjs"><code>scripts/activity.mjs</code></a>. No third-party widgets.</sub>
+
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/contact-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/contact-light.svg">
+  <img alt="got an internship, a project, or a question? say hi." src="assets/contact-dark.svg" width="100%">
+</picture>
 
 <p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=java,py,ts,js,react,nextjs,tailwind,postgres,git,figma,postman" alt="Tech Stack" />
-  </a>
-</p>
-
----
-
-### GitHub Activity & Stats
-
-<div align="center">
-
-  <img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=matthewpriantara&theme=dark&hide_border=true&background=0D1117" alt="GitHub Streak" />
-
-  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=matthewpriantara&theme=github_dark" alt="GitHub Profile Summary" />
-
-</div>
-
-<br />
-
-<!-- SNAKE CONTRIBUTION ANIMATION -->
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/matthewpriantara/matthewpriantara/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />
-</div>
-
-<br />
-
-<p align="center">
-  <sub>Designed with simplicity in mind.</sub>
+  <a href="https://matthewpriantara.web.id"><picture>  <source media="(prefers-color-scheme: dark)" srcset="assets/btn-site-dark.svg">  <source media="(prefers-color-scheme: light)" srcset="assets/btn-site-light.svg">  <img alt="PORTFOLIO" src="assets/btn-site-dark.svg" height="42"></picture></a>
+  <a href="https://www.linkedin.com/in/matthew-priantara-13402237a/"><picture>  <source media="(prefers-color-scheme: dark)" srcset="assets/btn-linkedin-dark.svg">  <source media="(prefers-color-scheme: light)" srcset="assets/btn-linkedin-light.svg">  <img alt="LINKEDIN" src="assets/btn-linkedin-dark.svg" height="42"></picture></a>
+  <a href="mailto:matthewpriantara99@gmail.com"><picture>  <source media="(prefers-color-scheme: dark)" srcset="assets/btn-email-dark.svg">  <source media="(prefers-color-scheme: light)" srcset="assets/btn-email-light.svg">  <img alt="EMAIL" src="assets/btn-email-dark.svg" height="42"></picture></a>
 </p>
