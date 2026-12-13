@@ -27,21 +27,11 @@ ${pic("ch-projects", "Chapter 02, projects: things I've built")}
 ${rows.join("\n")}
 </table>
 
-<sub>More on <a href="https://matthewpriantara.web.id">matthewpriantara.web.id</a>, including the designs I made in Figma.</sub>
-
-${pic("ch-stack", "Chapter 03, stack: what I build with")}
-
-${pic("stack", "Tech stack grouped by layer")}
-
-${pic("ch-achievements", "Chapter 04, achievements: wins so far")}
+${pic("ch-achievements", "Chapter 03, achievements: wins so far")}
 
 ${pic("awards", "1st place, Dynamic Web Programming at Informatics Competition 2026. 1st place, National UI/UX Design Competition at Hology 8.0. Finalist, GEMASTIK XIX 2026 Software Development.")}
 
-${pic("ch-journey", "Chapter 05, journey: where I've been")}
-
-${pic("journey", "Roles in organisations and committees from 2024 to 2026")}
-
-${pic("ch-activity", "Chapter 06, activity: on GitHub lately")}
+${pic("ch-activity", "Chapter 04, activity: on GitHub lately")}
 
 ${pic("activity", "GitHub contributions, streaks and languages")}
 

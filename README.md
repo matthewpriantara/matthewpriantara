@@ -31,24 +31,10 @@ I'm Matthew. I study Software Engineering Technology at Universitas Gadjah Mada 
   </tr>
 </table>
 
-<sub>More on <a href="https://matthewpriantara.web.id">matthewpriantara.web.id</a>, including the designs I made in Figma.</sub>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/ch-stack-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/ch-stack-light.svg">
-  <img alt="Chapter 03, stack: what I build with" src="assets/ch-stack-dark.svg" width="100%">
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg">
-  <img alt="Tech stack grouped by layer" src="assets/stack-dark.svg" width="100%">
-</picture>
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/ch-achievements-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/ch-achievements-light.svg">
-  <img alt="Chapter 04, achievements: wins so far" src="assets/ch-achievements-dark.svg" width="100%">
+  <img alt="Chapter 03, achievements: wins so far" src="assets/ch-achievements-dark.svg" width="100%">
 </picture>
 
 <picture>
@@ -58,21 +44,9 @@ I'm Matthew. I study Software Engineering Technology at Universitas Gadjah Mada 
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/ch-journey-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/ch-journey-light.svg">
-  <img alt="Chapter 05, journey: where I've been" src="assets/ch-journey-dark.svg" width="100%">
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/journey-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/journey-light.svg">
-  <img alt="Roles in organisations and committees from 2024 to 2026" src="assets/journey-dark.svg" width="100%">
-</picture>
-
-<picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/ch-activity-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/ch-activity-light.svg">
-  <img alt="Chapter 06, activity: on GitHub lately" src="assets/ch-activity-dark.svg" width="100%">
+  <img alt="Chapter 04, activity: on GitHub lately" src="assets/ch-activity-dark.svg" width="100%">
 </picture>
 
 <picture>

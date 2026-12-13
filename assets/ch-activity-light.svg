@@ -4,8 +4,8 @@
 
 
   <polygon points="10.00,16.00 11.59,19.82 15.71,20.15 12.57,22.83 13.53,26.85 10.00,24.70 6.47,26.85 7.43,22.83 4.29,20.15 8.41,19.82" fill="#7b1528" stroke-linejoin="round" />
-  <text x="24" y="26" font-family='"Geist Mono",ui-monospace,monospace' font-weight="400" font-size="11" letter-spacing="2.4" fill="#635a5b" text-anchor="start">CHAPTER .06 --- ACTIVITY</text>
+  <text x="24" y="26" font-family='"Geist Mono",ui-monospace,monospace' font-weight="400" font-size="11" letter-spacing="2.4" fill="#635a5b" text-anchor="start">CHAPTER .04 --- ACTIVITY</text>
   <text x="2" y="68" font-family='"Geist",system-ui,sans-serif' font-weight="900" font-size="32" letter-spacing="-1" fill="#150c0e">On GitHub lately</text>
   <text x="292.976" y="62" transform="rotate(-4 292.976 62)" font-family='"Caveat",cursive' font-weight="600" font-size="22" fill="#7b1528">redrawn every day</text>
-  <path d="M2 86 Q17 84.97 32 86 Q47 87.48 62 86 Q77 84.93 92 86 Q107 86.72 122 86 Q137 84.77 152 86 Q167 87.44 182 86 Q197 85.12 212 86 Q227 86.81 242 86 Q257 84.61 272 86 Q287 87.31 302 86 Q317 85.24 332 86 Q347 86.97 362 86 Q377 84.52 392 86 Q407 87.13 422 86 Q437 85.28 452 86 Q467 87.17 482 86 Q497 84.53 512 86 Q527 86.93 542 86 Q557 85.22 572 86 Q587 87.35 602 86 Q617 84.64 632 86 Q647 86.78 662 86 Q677 85.08 692 86 Q707 87.46 722 86 Q737 84.81 752 86 Q767 86.72 782 86 Q797 84.89 812 86 Q820 87.48 828 86" fill="none" stroke="#948a8a" stroke-width="1.1" stroke-linecap="round"/>
+  <path d="M2 86 Q17 85.21 32 86 Q47 86.91 62 86 Q77 84.54 92 86 Q107 87.20 122 86 Q137 85.28 152 86 Q167 87.10 182 86 Q197 84.52 212 86 Q227 87.00 242 86 Q257 85.26 272 86 Q287 87.29 302 86 Q317 84.59 332 86 Q347 86.83 362 86 Q377 85.14 392 86 Q407 87.43 422 86 Q437 84.75 452 86 Q467 86.73 482 86 Q497 84.96 512 86 Q527 87.48 542 86 Q557 84.94 572 86 Q587 86.73 602 86 Q617 84.76 632 86 Q647 87.44 662 86 Q677 85.13 692 86 Q707 86.82 722 86 Q737 84.60 752 86 Q767 87.30 782 86 Q797 85.25 812 86 Q820 86.99 828 86" fill="none" stroke="#948a8a" stroke-width="1.1" stroke-linecap="round"/>
 </svg>

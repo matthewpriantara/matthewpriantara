@@ -222,7 +222,7 @@ function contactCard(t) {
   const H = 196
   const body = `
   ${star(36, 42, 6, t.primary)}
-  ${mono(t, 50, 46, "CHAPTER .07 --- CONTACT", { size: 11, ls: 2.4 })}
+  ${mono(t, 50, 46, "CHAPTER .05 --- CONTACT", { size: 11, ls: 2.4 })}
   <text x="34" y="96" font-family='${FAMILY.hand}' font-weight="600" font-size="38" fill="${t.fg}">${esc(contact.line1)}</text>
   <text x="34" y="134" font-family='${FAMILY.hand}' font-weight="600" font-size="38" fill="${t.fg}">${esc(contact.line2.split("|")[0])}<tspan fill="${t.primary}">${esc(contact.line2.split("|")[1])}</tspan></text>
   ${mono(t, 36, 168, contact.meta, { size: 10.5, ls: 1.6, fill: t.muted })}
@@ -243,18 +243,14 @@ function button(t, label) {
 // ---------------------------------------------------------------- write
 const chapters = [
   [2, "projects", "Things I've built", "tap a card"],
-  [3, "stack", "What I build with", "the tools behind those"],
-  [4, "achievements", "Wins so far", "all team efforts"],
-  [5, "journey", "Where I've been", "green = still there"],
-  [6, "activity", "On GitHub lately", "redrawn every day"],
+  [3, "achievements", "Wins so far", "all team efforts"],
+  [4, "activity", "On GitHub lately", "redrawn every day"],
 ]
 for (const [mode, t] of Object.entries(THEMES)) {
   out.push(write(`assets/hero-${mode}.svg`, hero(t)))
   for (const [n, label, title, note] of chapters) out.push(write(`assets/ch-${label}-${mode}.svg`, chapter(t, n, label, title, note)))
   for (const p of projects) out.push(write(`assets/cards/${p.slug}-${mode}.svg`, card(t, p)))
-  out.push(write(`assets/stack-${mode}.svg`, stackSheet(t)))
   out.push(write(`assets/awards-${mode}.svg`, awardBoard(t)))
-  out.push(write(`assets/journey-${mode}.svg`, journeyMap(t)))
   out.push(write(`assets/contact-${mode}.svg`, contactCard(t)))
   for (const [slug, label] of contact.buttons) out.push(write(`assets/btn-${slug}-${mode}.svg`, button(t, label)))
 }
